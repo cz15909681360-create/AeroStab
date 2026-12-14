@@ -1,0 +1,51 @@
+AeroStab 航稳 · Windows x64
+第三方组件与来源
+
+以下组件清单对应 v1.3.1 的 Windows 便携包。所列许可证及声明文件均随发行包提供，见包内的 licenses 目录和 _internal 子目录。
+
+运行与打包组件版本
+  Python 3.13.12
+  PySide6-Essentials 6.12.0
+  shiboken6 6.12.0
+  numpy 2.4.0
+  telemetry-parser 0.4.0
+  av 17.1.0
+  Pillow 12.2.0
+  opencv-python 4.13.0.92
+  PyYAML 6.0.3
+  psutil 7.2.2
+  charset-normalizer 3.4.3
+  PyInstaller 6.20.0
+  defusedxml 0.7.1
+  typing-extensions 4.15.0
+
+Python 发行版  https://www.python.org/downloads/
+PyInstaller 引导程序与例外条款见 PyInstaller.txt
+https://github.com/pyinstaller/pyinstaller
+
+Qt 6 / PySide6 / Shiboken6
+Qt 为 The Qt Company Ltd. 及贡献者的作品。动态链接库与插件在 _internal 内。
+参见 LGPL-3.0.txt 与 GPL-3.0.txt。
+https://download.qt.io/archive/qt/6.12/6.12.0/single/
+https://download.qt.io/official_releases/QtForPython/
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+
+FFmpeg 8.1.1 full_build (Gyan) 作为单独的命令行程序随附。
+构建信息与上游源代码地址见 FFmpeg-build.txt，许可文本见 GPL-3.0.txt。
+https://www.gyan.dev/ffmpeg/builds/
+https://github.com/FFmpeg/FFmpeg/commit/239f2c733d
+
+PyAV、其预编译媒体库和 OpenCV 单独携带的编解码库与以上命令行程序分开。
+参见 av.txt、av-authors.txt、opencv-python.txt、opencv-python-3rd-party.txt 以及本目录中的 GPL 和 LGPL 文本。
+https://github.com/PyAV-Org/PyAV
+https://github.com/PyAV-Org/pyav-ffmpeg
+https://github.com/opencv/opencv-python
+https://ffmpeg.org/download.html
+
+NumPy 的声明与许可证在 _internal/numpy-2.4.0.dist-info/licenses 内。
+https://github.com/numpy/numpy
+
+telemetry-parser，AdrianEddy 及贡献者，MIT OR Apache-2.0，参见 Apache-2.0.txt。
+https://github.com/AdrianEddy/telemetry-parser
+
+Pillow、PyYAML、psutil、charset-normalizer、defusedxml、typing-extensions 的许可原文见同名文件。
